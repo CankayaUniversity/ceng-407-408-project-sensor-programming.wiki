@@ -14,7 +14,6 @@ Android devices have many hardware components, such as orientation sensors, prox
    In our research, we have seen that different applications have been made about the Bluetooth controlled robots.  If we look at  [3], this thesis was written using Bluetooth technology in Android phones to control the direction of movement of the robot and additionally to adapt robot to move light objects with the aid of the added motor. Robot control is provided with Bluetooth on Android phones. In another thesis [4], used Arduino Uno as a microprocessor. And this microprocessor robot's brain.
 
 //TODO
-
     In conclusion, [1]designed this project for creating a robot which can be controlled with Bluetooth with Android device.For this application, life can be easier. We can add more features like Wi-Fi connectivity, robotic arms, camera and different types of sensors for this project. There is no limit to what can be done using any types of sensors such as, speed sensor, temperature sensor, PIR sensor, ultrasonic sensor, etc. Also, [5] such projects will be a source of inspiration for projects to facilitate the lives of people with disabilities.
 
  REFERENCES 
