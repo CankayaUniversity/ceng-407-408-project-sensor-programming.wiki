@@ -12,7 +12,9 @@ A number of searchers have been carried out in this regard [1] - [14].  Saurabh 
  In this project, Saurabh Khoje [1] designed the robot will be controlled by an Android application and connectivity between the robot and smartphone will be based on the Bluetooth technology.  Android application can send data to the robot using with HC05 Bluetooth module which connected on Arduino.  Those data will send the data to micro-controller. When sending input from users to the microcontroller, the microcontroller will process the data. After that, the robot can move according to with this output.
 Android devices have many hardware components, such as orientation sensors, proximity sensors.Sharma at all.[2] new generation smartphones have proximity sensors and acceleration sensors also included Bluetooth module and are powered by different operating systems such as Android.
    In our research, we have seen that different applications have been made about the Bluetooth controlled robots.  If we look at  [3], this thesis was written using Bluetooth technology in Android phones to control the direction of movement of the robot and additionally to adapt robot to move light objects with the aid of the added motor. Robot control is provided with Bluetooth on Android phones. In another thesis [4], used Arduino Uno as a microprocessor. And this microprocessor robot's brain.
+
 //TODO
+
     In conclusion, [1]designed this project for creating a robot which can be controlled with Bluetooth with Android device.For this application, life can be easier. We can add more features like Wi-Fi connectivity, robotic arms, camera and different types of sensors for this project. There is no limit to what can be done using any types of sensors such as, speed sensor, temperature sensor, PIR sensor, ultrasonic sensor, etc. Also, [5] such projects will be a source of inspiration for projects to facilitate the lives of people with disabilities.
 
  REFERENCES 
