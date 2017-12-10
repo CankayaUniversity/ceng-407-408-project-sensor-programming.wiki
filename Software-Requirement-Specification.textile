@@ -30,7 +30,7 @@ Software Requirements Specification
 Table of Contents
 
 
-"1.INTRODUCTION":https://github.com/CankayaUniversity/ceng-407-408-project-sensor-programming/wiki/Software-Requirement-Specification#1.INTRODUCTION
+"1.INTRODUCTION":https://github.com/CankayaUniversity/ceng-407-408-project-sensor-programming/wiki/Software-Requirement-Specification#1.
 
 1.1 Purpose  
 
