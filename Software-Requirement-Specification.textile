@@ -223,9 +223,9 @@ Members of the software team will give you a brief overview of what tasks you ar
      Figure 1. All sprints on the Scrum Board
 
  
-    Figure 2. Scrum Board with task
-
+   
  !http://oi65.tinypic.com/27zdizd.jpg(figure 2)!
+ Figure 2. Scrum Board with task
 
 2.2 User Characteristic
 
