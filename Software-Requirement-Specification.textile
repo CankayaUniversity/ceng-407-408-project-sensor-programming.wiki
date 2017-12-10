@@ -30,7 +30,7 @@ Software Requirements Specification
 Table of Contents
 
 
-1.INTRODUCTION.........................................................................................................4
+"1.INTRODUCTION.........................................................4":https://github.com/CankayaUniversity/ceng-407-408-project-sensor-programming/wiki/Software-Requirement-Specification#1.INTRODUCTION
 
 1.1 Purpose .......................................................................................................... 4 
 
@@ -170,7 +170,7 @@ Figure 3  Menu Use Case for User
 
  
 
-1.	INTRODUCTION
+#1.INTRODUCTION
 
 
 1.1 Purpose
