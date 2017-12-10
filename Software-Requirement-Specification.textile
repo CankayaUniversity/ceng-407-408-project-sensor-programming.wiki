@@ -184,26 +184,7 @@ The purpose of this document is describing the project which is called sensor pr
 
 
 
-Term	Definition
-User	The user who interacts with the application. Anyone with an Android phone can use this application.
-	
-	
-Arduino Uno	The Arduino Uno is the robot’s brain [1]
-	
-DC Motor	The DC motor makes the system moving
-	
-	
-HC-06 Bluetooth
-Module	The HC-06 Bluetooth module to provide connectivity and designed a tiny car as a robot.
-	
-	
-Android Devices	The Android devices provide remote control of the robot.
-	
-	
-Ultrasonic Sensor
-
-	Ultrasonic sensors are sensors that emit ultrasonic sound waves and can determine the distance between them by calculating the time it takes for them to strike the obstacles.
-Motor Shield	The Motor Shield controls the speed and direction of the motor.
+!http://oi64.tinypic.com/xpttat.jpg(tablo1)!
 	
 
 
