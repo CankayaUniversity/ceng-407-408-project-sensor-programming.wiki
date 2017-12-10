@@ -170,8 +170,7 @@ Figure 3  Menu Use Case for User
 
  
 
-1.INTRODUCTION"":#1.INTRODUCTION
-
+"1.INTRODUCTION":#1.INTRODUCTION
 
 1.1 Purpose
 
