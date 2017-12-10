@@ -228,6 +228,8 @@ Members of the software team will give you a brief overview of what tasks you ar
  Figure 2. Scrum Board with task
 
 
+
+
 2.2 User Characteristic
 
 2.2.1. Participant
