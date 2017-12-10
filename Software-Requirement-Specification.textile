@@ -238,13 +238,13 @@ Requirement Specification chapter is written for software developers and details
 6) ("Done") indicates processes that are running successfully.
 Members of the software team will give you a brief overview of what tasks you are working on in Scrum the day before and what your tasks are about to finish. Tasks that will not finish in a day are marked with a red dot. Thus, the obstacle to be encountered is easily detected and resumed from where it left off. The advantages of Scrum is included working with specialists in with small size group, playing an important role in communication, facilitating information sharing with day-to-day meetings, self-organization, and self-planning [1]. It also focuses on the consistency of stages and the duration of the order with software development process models to improve the intended software product within time and cost estimates [2].
 
- 
+ !http://oi65.tinypic.com/2hptzfc.jpg(figure 1)!
      Figure 1. All sprints on the Scrum Board
 
  
     Figure 2. Scrum Board with task
 
- 
+ !http://oi65.tinypic.com/27zdizd.jpg(figure 2)!
 
 2.2 User Characteristic
 
@@ -284,7 +284,7 @@ Back
 Exit
 
 Diagram:
-!https://ibb.co/ekM72w(Figure 3)!
+!http://oi63.tinypic.com/1581my8.jpg(figure 3)!
 
  
 Figure 3. Menu Use Case for User
