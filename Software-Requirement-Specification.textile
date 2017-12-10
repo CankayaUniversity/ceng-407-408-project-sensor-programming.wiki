@@ -170,7 +170,7 @@ Figure 3  Menu Use Case for User
 
  
 
-"1.INTRODUCTION":https://github.com/CankayaUniversity/ceng-407-408-project-vlan-with-using-cisco-ios/wiki/Software-Requirements-Specification#3-requirements-specification#1.INTRODUCTION
+"1.INTRODUCTION":https://github.com/CankayaUniversity/ceng-407-408-project-vlan-with-using-cisco-ios/wiki/Software-Requirements-Specification#3-requirements-specification
 
 
 1.1 Purpose
