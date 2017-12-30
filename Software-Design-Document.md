@@ -25,7 +25,7 @@
 
 
 
-![](https://i.hizliresim.com/OyYa8Q.png)
+![](https://i.hizliresim.com/bLq908.png)
 
 
 
