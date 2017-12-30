@@ -153,7 +153,7 @@ Scrum is a method for experiencing agile software development principles. For th
 Members of the software team will give you a brief overview of what tasks you are working on in Scrum the day before and what your tasks are about to finish. Tasks that will not finish in a day are marked with a red dot. Thus, the obstacle to be encountered is easily detected and resumed from where it left off. The advantages of Scrum is included working with specialists in with small size group, playing an important role in communication, facilitating information sharing with day-to-day meetings, self-organization, and self-planning [3]. It also focuses on the consistency of stages and the duration of the order with software development process models to improve the intended software product within time and cost estimates [4].
  
 
-![Figure 4. Scrum Board with Task](https://hizliresim.com/4G79DG)
+![Figure 4. Scrum Board with Task](https://hizliresim.com/4G79DG.png)
 Figure 4. Scrum Board with task
 
 
@@ -163,7 +163,7 @@ The project manager uses the Gantt chart to monitor and assess the work of the p
 What works in a project is written once, or sometimes it is kept in mind, and when things start to blend in the project, and when the time is constrained, it may not be clear what time it will work and how long it will work. In summary, with this application, work, personnel and time can be done in the project.
 
 
-![Figure 5. Gantt Chart](https://hizliresim.com/pGy2Ra)
+![Figure 5. Gantt Chart](https://hizliresim.com/pGy2Ra.png)
 Figure 5. Gantt Chart 
 
 ## 2.1.1	Class Diagram
@@ -171,7 +171,7 @@ Figure 5. Gantt Chart
 
 
 
-![Figure 6. Class Diagram for Sensor Programming](https://hizliresim.com/MaNRE1)
+![Figure 6. Class Diagram for Sensor Programming](https://hizliresim.com/MaNRE1.png)
 Figure 6. Class Diagram for Sensor Programming
 
 
@@ -210,7 +210,7 @@ Priority: High
 
 
 
-![Figure 7.  Activity Diagram](https://hizliresim.com/WGBoZm)
+![Figure 7.  Activity Diagram](https://hizliresim.com/WGBoZm.png)
 Figure 7.  Activity Diagram 
 
 Figure 7 shows how the Sensor programming works as an activity diagram. As a first step, the user will open the Bluetooth connection on the Android device. The user will launch the Android application which is installed. If the Bluetooth connection is not turned on and the application is started, the user will exit the application and return to the first stage. If the Bluetooth connection is on, the user will start using the movement keys to move the robot. In this way, the user can control the movement of the robot.
@@ -233,7 +233,7 @@ Exit
 
 Diagram:
 
-![Figure 8. Menu Use Case for User](https://hizliresim.com/9DMbEZ) 
+![Figure 8. Menu Use Case for User](https://hizliresim.com/9DMbEZ.png) 
 Figure 8. Menu Use Case for User
 
 
