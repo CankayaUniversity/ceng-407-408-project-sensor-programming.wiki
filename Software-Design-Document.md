@@ -88,7 +88,7 @@ The Android operating system consists of 4 layers. [1] (figure 1)
 
 
 
-https://ibb.co/fMuBMb
+![Figure 1](https://ibb.co/fMuBMb)
 
 
 
