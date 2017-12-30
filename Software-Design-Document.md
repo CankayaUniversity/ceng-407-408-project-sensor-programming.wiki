@@ -25,8 +25,7 @@
 
 
 
-//TODO CONTENT
-
+![](https://i.hizliresim.com/LOkGG1.png)
 
 
 
@@ -118,8 +117,7 @@ In our daily lives, sensors used in conjunction with electronic devices play a v
 ### 1.3 Glossary
 
 
-![](https://hizliresim.com/V3oB5r)
-	
+![](https://i.hizliresim.com/V3oB5r.png)
 ### 1.4 Overview of Document
 
 The remaining chapters and their contents are listed below.
