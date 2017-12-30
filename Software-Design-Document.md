@@ -40,12 +40,19 @@
 List of Figures
 
 Figure 1. Android layers
+
 Figure 2. Arduino Uno
+
 Figure 3. All sprints on the Scrum Board  
+
 Figure 4. Scrum Board with task
+
 Figure 5. Gantt Chart
+
 Figure 6. Class Diagram for Sensor Programming
+
 Figure 7. Activity Diagram 
+
 Figure 8. Menu Use Case for User
 
 
@@ -81,7 +88,7 @@ The Android operating system consists of 4 layers. [1] (figure 1)
 
 
 
-// TODO PHOTO
+https://ibb.co/fMuBMb
 
 
 
