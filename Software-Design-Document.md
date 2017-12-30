@@ -153,7 +153,7 @@ Scrum is a method for experiencing agile software development principles. For th
 Members of the software team will give you a brief overview of what tasks you are working on in Scrum the day before and what your tasks are about to finish. Tasks that will not finish in a day are marked with a red dot. Thus, the obstacle to be encountered is easily detected and resumed from where it left off. The advantages of Scrum is included working with specialists in with small size group, playing an important role in communication, facilitating information sharing with day-to-day meetings, self-organization, and self-planning [3]. It also focuses on the consistency of stages and the duration of the order with software development process models to improve the intended software product within time and cost estimates [4].
  
 
-![Figure 4. Scrum Board with Task](https://hizliresim.com/4G79DG.png)
+![Figure 4. Scrum Board With Task](https://i.hizliresim.com/ROmGQZ.png)
 Figure 4. Scrum Board with task
 
 
