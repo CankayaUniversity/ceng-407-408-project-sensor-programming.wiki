@@ -88,7 +88,7 @@ The Android operating system consists of 4 layers. [1] (figure 1)
 
 
 
-![Figure 1. Android Layers](http://tinypic.com/r/25jjju9/9)
+![Figure 1. Android Layers](https://i.hizliresim.com/zJ8Gb9.png)
 
 
 
@@ -105,7 +105,7 @@ We decided to use Arduino UNO (Figure 2) in our project. Because it is cheaper t
 
 
 
-//TODO PHOTO
+![Figure 2. Arduino Uno](https://i.hizliresim.com/bLqvOV.png)
 
 
 Figure 2. Arduino Uno
@@ -118,7 +118,7 @@ In our daily lives, sensors used in conjunction with electronic devices play a v
 ### 1.3 Glossary
 
 
-//TODO PHOTO
+![](https://hizliresim.com/V3oB5r)
 	
 ### 1.4 Overview of Document
 
@@ -140,7 +140,7 @@ We are senior students interested in Robotics in Computer Engineering department
 While developing the project, we planned to use the Scrum of the Agile software development methodology. A brief description of Scrum is the application development method in software engineering. The basic feature of this development method depends on the observer, the developer, and the repetition. The product owner is the person who gives the products quests, the scrum manager who manages the development team, and a development team is a group of developers working on the program according to the program. The development team has a daily meeting every morning which should be maximum 15 minutes. First, the development and problems of the project are kept on a daily basis and the development of the project is monitored by everyone. At the next stage, product functions are delivered to the customer at regular intervals and evaluated by the customer. And finally, product requirements are not determined at the same time, they are evaluated repeatedly, and adaptations and adjustments are made according to the situation. The aim is to produce the desired product quickly, cheaply and in good quality. Scrum’s period of time which could be 30 days on average. The actions requested by the user are developed and re-glanced over a period of two or four weeks called "Sprint" (figure 3). These sprints are based on the requirements of the user. At the end of each Sprint, the functional part of the software is gone and the customer is available for delivery (presented to the customer for validation). 
 
 
-// TODO PHOTO
+![Figure 3. All Sprints on the Scrum Board](https://i.hizliresim.com/QpDygk.png)
 Figure 3. All sprints on the Scrum Board
 
 Scrum is a method for experiencing agile software development principles. For this reason, the scrum board consists of six phases. These are such as (figure 4): 
@@ -153,7 +153,7 @@ Scrum is a method for experiencing agile software development principles. For th
 Members of the software team will give you a brief overview of what tasks you are working on in Scrum the day before and what your tasks are about to finish. Tasks that will not finish in a day are marked with a red dot. Thus, the obstacle to be encountered is easily detected and resumed from where it left off. The advantages of Scrum is included working with specialists in with small size group, playing an important role in communication, facilitating information sharing with day-to-day meetings, self-organization, and self-planning [3]. It also focuses on the consistency of stages and the duration of the order with software development process models to improve the intended software product within time and cost estimates [4].
  
 
-//TODO PHOTO
+![Figure 4. Scrum Board with Task](https://hizliresim.com/4G79DG)
 Figure 4. Scrum Board with task
 
 
@@ -163,7 +163,7 @@ The project manager uses the Gantt chart to monitor and assess the work of the p
 What works in a project is written once, or sometimes it is kept in mind, and when things start to blend in the project, and when the time is constrained, it may not be clear what time it will work and how long it will work. In summary, with this application, work, personnel and time can be done in the project.
 
 
- //TODO PHOTO
+![Figure 5. Gantt Chart](https://hizliresim.com/pGy2Ra)
 Figure 5. Gantt Chart 
 
 ## 2.1.1	Class Diagram
@@ -171,8 +171,7 @@ Figure 5. Gantt Chart
 
 
 
-
-//TODO PHOTO
+![Figure 6. Class Diagram for Sensor Programming](https://hizliresim.com/MaNRE1)
 Figure 6. Class Diagram for Sensor Programming
 
 
@@ -211,10 +210,7 @@ Priority: High
 
 
 
-
-//TODO PHOTO
-
-
+![Figure 7.  Activity Diagram](https://hizliresim.com/WGBoZm)
 Figure 7.  Activity Diagram 
 
 Figure 7 shows how the Sensor programming works as an activity diagram. As a first step, the user will open the Bluetooth connection on the Android device. The user will launch the Android application which is installed. If the Bluetooth connection is not turned on and the application is started, the user will exit the application and return to the first stage. If the Bluetooth connection is on, the user will start using the movement keys to move the robot. In this way, the user can control the movement of the robot.
@@ -237,8 +233,7 @@ Exit
 
 Diagram:
 
-//TODO PHOTO
- 
+![Figure 8. Menu Use Case for User](https://hizliresim.com/9DMbEZ) 
 Figure 8. Menu Use Case for User
 
 
