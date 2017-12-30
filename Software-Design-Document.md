@@ -172,7 +172,7 @@ Figure 5. Gantt Chart
 
 
 
-![Figure 6. Class Diagram for Sensor Programming](https://hizliresim.com/MaNRE1.png)
+![Figure 6. Class Diagram for Sensor Programming](https://i.hizliresim.com/MaNRE1.png)
 Figure 6. Class Diagram for Sensor Programming
 
 
@@ -211,7 +211,7 @@ Priority: High
 
 
 
-![Figure 7.  Activity Diagram](https://hizliresim.com/WGBoZm.png)
+![Figure 7.  Activity Diagram](https://i.hizliresim.com/WGBoZm.png)
 Figure 7.  Activity Diagram 
 
 Figure 7 shows how the Sensor programming works as an activity diagram. As a first step, the user will open the Bluetooth connection on the Android device. The user will launch the Android application which is installed. If the Bluetooth connection is not turned on and the application is started, the user will exit the application and return to the first stage. If the Bluetooth connection is on, the user will start using the movement keys to move the robot. In this way, the user can control the movement of the robot.
@@ -234,7 +234,7 @@ Exit
 
 Diagram:
 
-![Figure 8. Menu Use Case for User](https://hizliresim.com/9DMbEZ.png) 
+![Figure 8. Menu Use Case for User](https://i.hizliresim.com/9DMbEZ.png) 
 Figure 8. Menu Use Case for User
 
 
