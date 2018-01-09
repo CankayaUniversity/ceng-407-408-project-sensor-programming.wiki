@@ -4,3 +4,4 @@
 * [Literature Review](https://github.com/CankayaUniversity/ceng-407-408-project-sensor-programming/wiki/Literature-Review)
 * [Software Requirements Specification](https://github.com/CankayaUniversity/ceng-407-408-project-sensor-programming/wiki/Software-Requirement-Specification)
 * [Software Design Document](https://github.com/CankayaUniversity/ceng-407-408-project-sensor-programming/wiki/Software-Design-Document)
+* [Project Report](https://github.com/CankayaUniversity/ceng-407-408-project-sensor-programming/wiki/Project-Report)
