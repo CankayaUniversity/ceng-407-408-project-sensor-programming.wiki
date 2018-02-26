@@ -1,0 +1,1 @@
+* [Proje Plan](https://docs.google.com/spreadsheets/d/10sZGoQomPATErnOOKfUBdEHv3-nMLOUFYQihvhXw6io/edit#gid=436101936)
