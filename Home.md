@@ -6,3 +6,4 @@
 * [Software Design Document](https://github.com/CankayaUniversity/ceng-407-408-project-sensor-programming/wiki/Software-Design-Document)
 * [Project Report](https://github.com/CankayaUniversity/ceng-407-408-project-sensor-programming/wiki/Project-Report)
 * [Project Plan](https://github.com/CankayaUniversity/ceng-407-408-project-sensor-programming/wiki/Project-Plan)
+* [Test Plan](https://github.com/CankayaUniversity/ceng-407-408-project-sensor-programming/wiki/Test-Plan,-Test-Design-Specifications-and-Test-Cases)
