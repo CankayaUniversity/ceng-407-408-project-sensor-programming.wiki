@@ -24,19 +24,6 @@
 
 
 
-
-
-![](https://i.hizliresim.com/bLq9Xb.png)
-
-
-
-
-
-
-
-
- 
-
 List of Figures
 
 Figure 1. Android layers
