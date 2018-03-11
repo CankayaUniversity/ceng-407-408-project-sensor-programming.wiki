@@ -1,19 +1,21 @@
+                                         CANKAYA UNIVERSITY   
 
-                                      ÇANKAYA UNIVERSITY
-
-
-                                 Software Requirements Specification
+                                        Software Requirement Specification
 
 
 
-                            Sensor Programming with using Android Platform
+	                    SENSOR PROGRAMMING WITH USING ANDROID PLATFORM
 
 
-                                     Esra YILMAZ-201411070
-                                     Ahmet KARA-201611674
+
+	                       ESRA YILMAZ -201411070 && AHMET KARA-201611674
 
                                           10/12/2017
                                          -Revision(11.03.2018)
+
+
+
+
 
 
 
