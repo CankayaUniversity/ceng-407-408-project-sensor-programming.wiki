@@ -19,6 +19,7 @@
 
 
                                                            25/12/2017
+                                                      -Revision 11.03.2018
  
 
 
@@ -39,52 +40,65 @@
 List of Figures
 
 Figure 1. Android layers
-
 Figure 2. Arduino Uno
-
-Figure 3. All sprints on the Scrum Board  
-
+Figure 3. All sprints on the Scrum Board
 Figure 4. Scrum Board with task
-
 Figure 5. Gantt Chart
-
-Figure 6. Class Diagram for Sensor Programming
-
-Figure 7. Activity Diagram 
-
-Figure 8. Menu Use Case for User
+Figure 6. Project Plan
+Figure 7. Class Diagram for Sensor Programming
+Figure 8. Profile Management for User
+Figure 9.Activity Diagram
+Figure 10. Menu Use Case for User
 
 
 ## 1. INTRODUCTION
 
 ### 1.1 Purpose
 
-The purpose of this Software Design Document (SDD) is to present the details of the project entitled "Sensor programming using the Android platform". 
-The target group of this project is, someone who has an Android device and knows how to use this Android device and who has a Bluetooth connection can take advantage of this project. But our primary goal is to identify enemies in the military field. If the project is to be successful and military space is to be used, the enemy will be easily detected by the heat (infrared) and obstacle detection sensor.
-The purpose of our project is to control the basic movements of the robot using the Android application. The user must first install the Android application on the phone before the robot and the android device can communicate with each other. After installing the application, it can begin to use the application without any system registry. Once the user has entered the application, the robot should check to see if it is open. If it is not open, the robot should activate the robot with the on / off button. The user should also check that the Bluetooth connection is active on the device at the same time. If the robot is open and the user has turned on the application, then the interaction between the application and the robot is initiated via the Bluetooth connection. In the application, the user can move forward, backward, right, left with the help of the robot. The robot will be obstructed in the face of progress. The robot will be able to check whether these obstacles are moving objects using the obstacle recognition and temperature sensor. The robot will switch on the obstacle recognition sensor in the first place to see if there is an obstacle in front of it. If it detects an obstacle in front of you, it will activate the heat sensor (infrared sensor) with the body temperature of the living thing in mind. If it is the living thing, it will give a strong signal to warn. This is a prototype of a robot that can be used to detect a terrorist in the military field. This robot will deliver much better results using more robust and sophisticated materials.
-
- To provide a better understanding, this SDD includes various diagrams such as UML diagram, activity diagram.
+The purpose of this Software Design Document (SDD) is to present the details of the project
+entitled "Sensor programming using the Android platform".
+The target group of this project is, someone who has an Android device and knows how to
+use this Android device and who has a Bluetooth connection can take advantage of this
+project. But our primary goal is to identify enemies in the military field. If the project is to be
+successful and military space is to be used, the enemy will be easily detected by the heat
+(infrared) and obstacle detection sensor.
+The purpose of our project is to control the basic movements of the robot using the Android
+application. The user must first install the Android application on the phone before the robot
+and the android device can communicate with each other. After installing the application, it
+can begin to use the application without any system registry. Once the user has entered the
+application, the robot should check to see if it is open. If it is not open, the robot should
+activate the robot with the on / off button. The user should also check that the Bluetooth
+connection is active on the device at the same time. If the robot is open and the user has turned
+on the application, then the interaction between the application and the robot is initiated via
+the Bluetooth connection. In the application, the user can move forward, backward, right, left
+with the help of the robot. The robot will be obstructed in the face of progress. The robot will
+be able to check whether these obstacles are moving objects using the obstacle recognition and
+temperature sensor. The robot will switch on the obstacle recognition sensor in the first place
+to see if there is an obstacle in front of it. If it detects an obstacle in front of you, it will
+activate the heat sensor (infrared sensor) with the body temperature of the living thing in mind.
+If it is the living thing, it will give a strong signal to warn. This is a prototype of a robot that
+can be used to detect a terrorist in the military field. This robot will deliver much better results
+using more robust and sophisticated materials.
+To provide a better understanding, this SDD includes various diagrams such as UML
+diagram, activity diagram.
 
 
 ### 1.2 Scope
 
-This document contains a complete description of the design of Sensor programming with using Android devices.
-The Android platform, which has a Linux-based operating system, is being developed by communities such as Google and the Open Handset Alliance.It is an operating system which is low cost and open source code. Originally used for tablets and smartphones, today's applications are developing and are almost using everywhere in our lives.
+This document contains a complete description of the design of Sensor programming
+with using Android devices.
+The Android platform, which has a Linux-based operating system, is being developed
+by communities such as Google and the Open Handset Alliance.It is an operating system
+which is low cost and open source code. Originally used for tablets and smartphones, today's
+applications are developing and are almost using everywhere in our lives.
 The Android operating system consists of 4 layers. [1] (figure 1)
-1-	Linux Kernel
-2-	Libraries & Android Runtime
-3-	Application Framework
-4-	Applications
+1- Linux Kernel
 
+2- Libraries & Android Runtime
 
+3- Application Framework
 
-
-
-
-
-
-
-
+4- Applications
 
 
 ![Figure 1. Android Layers](https://i.hizliresim.com/zJ8Gb9.png)
@@ -93,15 +107,35 @@ The Android operating system consists of 4 layers. [1] (figure 1)
 
 	Figure 1. Android Layers
 
-As we can see in Figure 1, the Kernel is the first layer of the Android operating system which is used for memory management, process management, and networking. The second layer is Libraries and Runtime which includes all libraries on the Android operating system are written in C and C ++. It is invoked via java interface. This layer works with the Dalvik virtual machine. This also serves as a kind of translator between the application and the operating system. The third layer is application framework which is used to determine the structure of an application for the Android operating system. The fourth and last layer is Applications which provides interaction between applications written in Java and users.
-We decided to implement our sensor application on the Android platform. We decided to use the Java language while developing an app for the Android device. And we will use the Eclipse program for this Java language.
-Microprocessors are small computers which are programmed using various languages such as C / C ++, assembly, and run only one program. They have their own RAM memory and program memory, which is normally too small. The microprocessor is the robot's brain [2]. Two of the most popular microprocessors in the market which are Raspberry Pi and Arduino UNO. Arduino is an open source hardware and software platform that uses Atmel 8,16 or 32-bit AVR microcontrollers. The most popular Arduino is the Arduino UNO. Arduino is an open source hardware and software platform that uses Atmel 8,16 or 32-bit AVR microcontrollers. The most popular Arduino card is the Arduino UNO model. It can be easily programmed with Arduino libraries. It can detect signals by receiving analog and digital signals. Using signals from sensors, it helps to design robots and systems that interact with the environment. In this way, actions specific to the project, such as sound, light can create reactions. Raspberry Pi is a low-priced computer. It has the ability to work as a fully functioning computer, requiring fewer peripherals. Usually used with Linux operating systems. 
-We decided to use Arduino UNO (Figure 2) in our project. Because it is cheaper than Raspberry PI and we are at the beginning level, it will be easier for us. We decided to code Arduino UNO with the C language. The program we will code Arduino is a special coding program for Arduino.
-
-
-
-
-
+As we can see in Figure 1, the Kernel is the first layer on the Android operating system which
+is used for memory management, process management, and networking. The second layer is
+Libraries and Runtime which includes all libraries on Android operating system are written in
+C and C ++. It is invoked via java interface. This layer works with the Dalvik virtual machine.
+This also serves as a kind of translator between the application and the operating system. The
+third layer is application framework which is used to determine the structure of an application
+for the Android operating system. The fourth and last layer is Applications which provides
+interaction between applications written in Java and users.
+We decided to implement our sensor application on the Android platform. We decided
+to use the Java language while developing an app for the Android device. And we will use the
+Eclipse program for this Java language.
+Microprocessors are small computers which are programmed using various languages
+such as C / C ++, assembly, and run only one program. They have their own RAM memory
+and program memory, which is normally too small. The microprocessor is the robot's brain
+[2]. Two of the most popular microprocessors in the market which are Raspberry Pi and
+Arduino UNO. Arduino is an open source hardware and software platform that uses Atmel
+8,16 or 32-bit AVR microcontrollers. The most popular Arduino is the Arduino UNO.
+Arduino is an open source hardware and software platform that uses Atmel 8,16 or 32-bit
+AVR microcontrollers. The most popular Arduino card is the Arduino UNO model. It can be
+easily programmed with Arduino libraries. It can detect signals by receiving analog and digital
+signals. Using signals from sensors, it helps to design robots and systems that interact with the
+environment. In this way, actions specific to the project, such as sound, light can create
+reactions. Raspberry Pi is a low-priced computer. It has the ability to work as a fully
+functioning computer, requiring fewer peripherals. Usually used with Linux operating
+systems.
+We decided to use Arduino UNO (Figure 2) in our project. Because it is cheaper than
+Raspberry PI and we are at the beginning level, it will be easier for us. We decided to code
+Arduino UNO with the C language. The program we will code Arduino is a special coding
+program for Arduino.
 
 
 ![Figure 2. Arduino Uno](https://i.hizliresim.com/bLqvOV.png)
@@ -110,21 +144,48 @@ We decided to use Arduino UNO (Figure 2) in our project. Because it is cheaper t
 Figure 2. Arduino Uno
 
 
-In our daily lives, sensors used in conjunction with electronic devices play a vital role in facilitating life. Today, sensor technology is used in many areas. Examples of areas where sensor technology is used include military, airport, factory, shopping mall, and hospitals. Today, there are even taps that feel the movement of the hand using the sensor. There are many sensor types such as sound, vibration, transport, electric current, magnetic, radio, distance, speed, thermal, infrared, temperature. These types of sensors can create a much more specific use of the Android platform for users. These areas of use can be particularly suitable for people with disabilities, can guide them, and can alert them to obstacles to be met. It can be programmed to facilitate everyday life. In addition, the reliability of sensors is increasing day by day in terms of security. Sensors capable of detecting explosives or weapons have vital preventive measures to detect the location of terrorists, especially in military areas, to take countermeasures against possible terrorist attacks by civilian and military personnel. On the other hand, the sensor technology is being sold at a reasonable price as its use becomes more widespread over the years when it was first produced. This cost is cheap and easily accessible, especially in the Chinese market. There is no limit to what needs to be done with using sensor technology. These sensors are most commonly used devices, such as Android-based mobile phones, tablets, smart clocks. With these devices, we can send data to sensors and easily receive data. An example of this is to control a robot with an Android smartphone. With this communication between the devices, we can easily implement our needs. We have more than one option to communicate between devices. You can use any button on the mobile device, or you can say some words (voice commands) to other smart devices, such as a robot, clock, or some applications, or alert you to an obstacle when you see an obstacle. The purpose of our project is to control the basic movement of the robot using the Android application. The robot will be able to check whether there is a moving object using the obstacle recognition sensor and the temperature sensor.
-
+In our daily lives, sensors used in conjunction with electronic devices play a vital role
+in facilitating life. Today, sensor technology is used in many areas. Examples of areas where
+sensor technology is used include military, airport, factory, shopping mall, and hospitals.
+Today, there are even taps that feel the movement of the hand using the sensor. There are
+many sensor types such as sound, vibration, transport, electric current, magnetic, radio,
+distance, speed, thermal, infrared, temperature. These types of sensors can create a much more
+specific use of the Android platform for users. These areas of use can be particularly suitable
+for people with disabilities, can guide them, and can alert them to obstacles to be met. It can
+be programmed to facilitate everyday life. In addition, the reliability of sensors is increasing
+day by day in terms of security. Sensors capable of detecting explosives or weapons have vital
+preventive measures to detect the location of terrorists, especially in military areas, to take
+countermeasures against possible terrorist attacks by civilian and military personnel. On the
+other hand, the sensor technology is being sold at a reasonable price as its use becomes more
+widespread over the years when it was first produced. This cost is cheap and easily accessible,
+especially in the Chinese market. There is no limit to what needs to be done with using sensor
+technology. These sensors are most commonly used devices, such as Android-based mobile
+phones, tablets, smart clocks. With these devices, we can send data to sensors and easily
+receive data. An example of this is to control a robot with an Android smartphone. With this
+communication between the devices, we can easily implement our needs. We have more than
+one option to communicate between devices. You can use any button on the mobile device, or
+you can say some words (voice commands) to other smart devices, such as a robot, clock, or
+some applications, or alert you to an obstacle when you see an obstacle. The purpose of our
+project is to control the basic movement of the robot using the Android application. The robot
+will be able to check whether there is a moving object using the obstacle recognition sensor
+and the temperature sensor.
 
 
 ### 1.3 Glossary
 
 
 ![](https://i.hizliresim.com/V3oB5r.png)
+
 ### 1.4 Overview of Document
 
 The remaining chapters and their contents are listed below.
-
-Section 2 is the Architectural Design which describes the project development phase. Also, it contains the class diagram of the system and architecture design of the Robot's which describes the user, pre-conditions and post-conditions. Additionally, this section includes activity diagram of sensor programming
-Section 3 is Use Case Realization. In this section, a block diagram of the system, which is designed according to use cases in SRS document, is displayed and explained and explained prototype how it was used.
- 
+Section 2 is the Architectural Design which describes the project development phase.
+Also it contains class diagram of the system and architecture design of the Robot's which
+describes user, pre-conditions and post conditions. Additionally, this section includes activity
+diagram of sensor programming
+Section 3 is Use Case Realization. In this section, a block diagram of the system,
+which is designed according to use cases in SRS document, is displayed and explained and
+explained prototype how it was used.
 
 ### 1.5 Motivation
 
@@ -165,17 +226,25 @@ What works in a project is written once, or sometimes it is kept in mind, and wh
 ![Figure 5. Gantt Chart](https://i.hizliresim.com/9DMbmO.png)
 Figure 5. Gantt Chart 
 
+
+//photo project plan
+Figure 6. Project Plan
+
 ## 2.1.1	Class Diagram
 
 
 
-
 ![Figure 6. Class Diagram for Sensor Programming](https://i.hizliresim.com/MaNRE1.png)
-Figure 6. Class Diagram for Sensor Programming
+Figure 7. Class Diagram for Sensor Programming
 
 
-Figure 6 displays information about connections between the systems within the project.
- Robot Class is the main system, which contains other systems. It is responsible for connections between other systems such as Android Application, Ultrasonic Sensor, and Infrared Sensor. Android Application class represents user control the Robot’s movement methods such as go, back, turn left and turn right. Ultrasonic Sensor class is the part where the robot recognizes the obstacles. Admin class is an actor which manages the system. Infrared Sensor class detects the temperature of the obstacle detected by the ultrasonic sensor.
+Figure 7 displays information about connections between the systems within the project.
+Robot Class is the main system, which contains other systems. It is responsible for connections
+between other systems such as Android Application, Ultrasonic Sensor and Infrared Sensor.
+Android Application class represents user control the Robot’s movement methods such as go,
+back, turn left and turn right. Ultrasonic Sensor class is the part where the robot recognizes the
+obstacles. Admin class is for actor which manages the system. Infrared Sensor class detects the
+temperature of the obstacle detected by the ultrasonic sensor.
  
 
 ## 2.2 Architecture Design of Project
@@ -203,6 +272,8 @@ Post Conditions: Bluetooth must be connected to a device.
 
 Priority: High
 
+![Figure 8. Menu Use Case for User](https://i.hizliresim.com/9DMbEZ.png)
+Figure 8. Profile Management for User
 
 
 ## 2.3 Activity Diagram
@@ -210,9 +281,14 @@ Priority: High
 
 
 ![Figure 7.  Activity Diagram](https://i.hizliresim.com/WGBoZm.png)
-Figure 7.  Activity Diagram 
+Figure 9.  Activity Diagram 
 
-Figure 7 shows how the Sensor programming works as an activity diagram. As a first step, the user will open the Bluetooth connection on the Android device. The user will launch the Android application which is installed. If the Bluetooth connection is not turned on and the application is started, the user will exit the application and return to the first stage. If the Bluetooth connection is on, the user will start using the movement keys to move the robot. In this way, the user can control the movement of the robot.
+Figure 9 shows how the Sensor programming works as an activity diagram. As a first
+step, the user will open the Bluetooth connection on the Android device. The user will launch
+the Android application which is installed. If the Bluetooth connection is not turned on and
+the application is started, the user will exit the application and return to the first stage. If the
+Bluetooth connection is on, the user will start using the movement keys to move the robot. In
+this way the user can control the movement of the robot.
 
 
 
@@ -232,13 +308,15 @@ Exit
 
 Diagram:
 
-![Figure 8. Menu Use Case for User](https://i.hizliresim.com/9DMbEZ.png) 
-Figure 8. Menu Use Case for User
+ //phpoto menu
+Figure 10. Menu Use Case for User
 
 
 
-## 3.1 Brief Description of Figure 8:
-Figure 8 shows menu use case for user diagram. When the user entered the application, the user can display the controls menu then the user can control the robot by using this application. A user can execute functions of move right, move left, go and back.
+## 3.1 Brief Description for Figure 10:
+Figure 10 shows menu use case for user diagram. When the user entered the application, the
+user can display the controls menu then the user can control the robot by using this application.
+A user can execute functions of move right, move left, go and back.
 
 
 ## 3.2 Performance Requirement
@@ -250,9 +328,11 @@ Minimum requirements for running application are:
 ## 3.3 Software System attributes
 ### 3.3.1. Portability
 The application can design for Android platform.
+
 ### 3.3.2. Performance
 There will be no problem in terms of performance because the application is a simple application.
 The user should be as close as possible to the device because of Bluetooth is limited connection area.
+
 ### 3.3.3. Usability
 When the Bluetooth connection fails, an error message, which explains the reason that why the Bluetooth lose connection should be displayed.
 
