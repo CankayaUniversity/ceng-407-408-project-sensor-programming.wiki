@@ -39,7 +39,7 @@ In our daily lives, sensors used in conjunction with electronic devices play a v
 There are many sensor types such as sound, vibration, transport, electric current, magnetic, radio, distance, speed, thermal, infrared, temperature. These types of sensors can create a much more specific use of the Android platform for users. These sensors are most commonly used devices, such as Android-based mobile phones, tablets, smart clocks. With these devices, we can send data to sensors and easily receive data. An example of this is to control a robot with an Android smartphone. With this communication between the devices, we can easily implement our needs. We have more than one option to communicate between devices. You can use any button on the mobile device, or you can say some words (voice commands) to other smart devices, such as a robot, clock, or some applications, or alert you to an obstacle when you see an obstacle.
 These areas of use can be particularly suitable for people with disabilities, can guide them, and can alert them to obstacles to be met. It can be programmed to facilitate everyday life.
 In addition, the reliability of sensors is increasing day by day in terms of security. Sensors capable of detecting explosives or weapons have vital preventive measures to detect the location of terrorists, especially in military areas, to take countermeasures against possible terrorist attacks by civilian and military personnel.
-4
+
 On the other hand, the sensor technology is being sold at a reasonable price as its use becomes more widespread over the years when it was first produced. This cost is cheap and easily accessible, especially in the Chinese market.
 The purpose of our project is a small prototype to understand the basic motion of the robot using the Android application, and to understand if the robot is alive in the event of the obstruction. Using the obstacle recognition sensor and the temperature sensor, the robot will be able to check whether the obstacle it is facing is a moving object. If the obstacle is comparable to human body temperature, the robot will be signaled by the sensor. Through this excitement, they will be able to perceive and warn terrorists who have lain in ambush. The loss of life on this count will be the least. In addition, this robot will deliver much more reliable results using robust and sophisticated materials.
 There is only one user in this project as an actor. This user can be a soldier. During the application of this project, the user can control the robot using the Android device. The user will be able to use the Android device to control basic movements like left, right, forward and backward movement. The robot that moves, recognizes whether there is an obstacle due to the obstacle recognition sensor. If there is an obstacle, the temperature sensor is activated to determine whether the obstacle is human by looking at body temperature. If the obstacle is the human, the sensor will stimulate.
@@ -58,7 +58,6 @@ There is only one user in this project as an actor. This user can be a soldier. 
 1.5 Overview of the Document
 
 The second part of the document describes functionalities of The Sensor Programming with Using The Android Platform. Informal requirements are described and it is a context for technical requirement specification in the Requirement Specification chapter.
-6
 Requirement Specification chapter is written for software developers and details of the functionality of the application are described in technical terms. 
 
 2.	OVERALL DESCRIPTION
@@ -84,7 +83,7 @@ Members of the software team will give you a brief overview of what tasks you ar
  
    
  !http://oi65.tinypic.com/27zdizd.jpg(figure 2)!
- Figure 2. Scrum Board with task
+ Figure 2. Scrum Board with the task
 
 
 
@@ -146,7 +145,7 @@ Use Case:
 
 Diagram:
 
-//photo diagram
+!http://i63.tinypic.com/ojdsm9.png(Figure 4. Menu use case for User)!
 Figure 4. Menu Use Case for User
 
 Brief Description:
