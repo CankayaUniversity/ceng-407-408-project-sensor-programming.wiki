@@ -1,195 +1,51 @@
 
-ÇANKAYA UNIVERSITY
+                                        ÇANKAYA UNIVERSITY
 
+                                 Software Requirements Specification
 
 
 
+                            Sensor Programming with using Android Platform
 
 
+                                     Esra YILMAZ-201411070
+                                     Ahmet KARA-201611674
 
+                                          10/12/2017
+                                         -Revision(11.03.2018)
 
-
-
-
-
-
-
-
-Software Requirements Specification
-
-
-
-             Sensor Programming with using Android Platform
-
-
-                 Esra YILMAZ-201411070, Ahmet KARA-201611674
-
-10/12/2017
- 
-
-Table of Contents
-
-
-1.INTRODUCTION
-
-1.1 Purpose  
-
-1.2 Scope of Project
-
-1.3 Glossary 
-
-1.4 References
-
-1.5 Overview of the Document
-
-2. OVERALL DESCRIPTION 
- 
-2.1 Product Perspective
-
-2.1.1 Development Methodology
-
-2.2 User Characteristic
-
-2.2.1 Participants
-
-3. REQUIREMENTS SPECIFICATION 
-
-3.1 External Interface Requirements
-
-3.1.1 User interfaces
-
-3.1.2 Hardware interfaces
-
-3.1.3 Software interfaces
-
-3.1.4 Communications interfaces
-
-3.2 Functional Requirements
- 
-3.2.1 Menu Use Case for User
-
-3.3 Performance Requirement
-               
-3.4 Software System attributes
-
-3.4.1 Portability 
-
-3.4.2 Performance
-
-3.4.3 Usability
-
-3.4.4 Adaptability
-
-3.4.5 Scalability
-
-3.5 Safety Requirement
-
-4. REFERENCES
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-  						 
 
 
 List of Figures
 
 Figure 1 All sprints on the board
 Figure 2 Scrum Board with tasks
-
-
-Figure 3  Menu Use Case for User
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
+Figure 3 Profile Management Use Case for User
+Figure 4. Menu Use Case for User
  
 
 1.INTRODUCTION
 
 1.1 Purpose
 
-The purpose of this document is describing the project which is called sensor programming with using the Android platform. Our goal in this project is to create robots that recognize the obstacles. This document includes detailed information about requirements of the project. It reflects the identified constraints and proposed software functionalities. Moreover, the SRS document explains how the user interacts with the project. 
+The purpose of this document is describing the project which is called Sensor Programming with Using The Android Platform. Our goal in this project is to create a robot prototype that recognizes the obstacles and to minimize the loss of life against terrorist attacks in the military area with this robot prototype. This document includes detailed information about requirements of the project. It reflects the identified constraints and proposed software functionalities. Moreover, the SRS document explains how the user interacts with the project.
 
 1.2 Scope of Project
 
-	In our daily lives, sensors used in conjunction with electronic devices play a vital role in facilitating life. Today, sensor technology is used in many areas. Examples of areas where sensor technology is used include military, airport, factory, shopping mall, and hospitals. Today, there are even taps that feel the movement of the hand using the sensor. There are many sensor types such as sound, vibration, transport, electric current, magnetic, radio, distance, speed, thermal, infrared, temperature. These types of sensors can create a much more specific use of the Android platform for users. These areas of use can be particularly suitable for people with disabilities, can guide them, and can alert them to obstacles to be met. It can be programmed to facilitate everyday life. In addition, the reliability of sensors is increasing day by day in terms of security. Sensors capable of detecting explosives or weapons have vital preventive measures to detect the location of terrorists, especially in military areas, to take countermeasures against possible terrorist attacks by civilian and military personnel. On the other hand, the sensor technology is being sold at a reasonable price as its use becomes more widespread over the years when it was first produced. This cost is cheap and easily accessible, especially in the Chinese market. There is no limit to what needs to be done with using sensor technology. These sensors are most commonly used devices, such as Android-based mobile phones, tablets, smart clocks. With these devices, we can send data to sensors and easily receive data. An example of this is to control a robot with an Android smartphone. With this communication between the devices, we can easily implement our needs. We have more than one option to communicate between devices. You can use any button on the mobile device, or you can say some words (voice commands) to other smart devices, such as a robot, clock, or some applications, or alert you to an obstacle when you see an obstacle. The purpose of our project is to control the basic movement of the robot using the Android application. The robot will be able to check whether there is a moving object using the obstacle recognition sensor and the temperature sensor. In addition, this robot can be used in military areas if robust and advanced materials are used. In short, this project is a prototype of a robot that can be used in a more advanced and military field. In this project, there is only one user as an actor. During this project, the user can control the robot using Android devices. The user will be able to use the Android device to control basic movements such as left, right, forward, and backward movement. 
+In our daily lives, sensors used in conjunction with electronic devices play a vital role in facilitating life. There is no limit to what needs to be done with using sensor technology. Today, sensor technology is used in many areas. Examples of areas where sensor technology is used include military, airport, factory, shopping mall, and hospitals. Today, there are even taps that feel the movement of the hand using the sensor.
+There are many sensor types such as sound, vibration, transport, electric current, magnetic, radio, distance, speed, thermal, infrared, temperature. These types of sensors can create a much more specific use of the Android platform for users. These sensors are most commonly used devices, such as Android-based mobile phones, tablets, smart clocks. With these devices, we can send data to sensors and easily receive data. An example of this is to control a robot with an Android smartphone. With this communication between the devices, we can easily implement our needs. We have more than one option to communicate between devices. You can use any button on the mobile device, or you can say some words (voice commands) to other smart devices, such as a robot, clock, or some applications, or alert you to an obstacle when you see an obstacle.
+These areas of use can be particularly suitable for people with disabilities, can guide them, and can alert them to obstacles to be met. It can be programmed to facilitate everyday life.
+In addition, the reliability of sensors is increasing day by day in terms of security. Sensors capable of detecting explosives or weapons have vital preventive measures to detect the location of terrorists, especially in military areas, to take countermeasures against possible terrorist attacks by civilian and military personnel.
+4
+On the other hand, the sensor technology is being sold at a reasonable price as its use becomes more widespread over the years when it was first produced. This cost is cheap and easily accessible, especially in the Chinese market.
+The purpose of our project is a small prototype to understand the basic motion of the robot using the Android application, and to understand if the robot is alive in the event of the obstruction. Using the obstacle recognition sensor and the temperature sensor, the robot will be able to check whether the obstacle it is facing is a moving object. If the obstacle is comparable to human body temperature, the robot will be signaled by the sensor. Through this excitement, they will be able to perceive and warn terrorists who have lain in ambush. The loss of life on this count will be the least. In addition, this robot will deliver much more reliable results using robust and sophisticated materials.
+There is only one user in this project as an actor. This user can be a soldier. During the application of this project, the user can control the robot using the Android device. The user will be able to use the Android device to control basic movements like left, right, forward and backward movement. The robot that moves, recognizes whether there is an obstacle due to the obstacle recognition sensor. If there is an obstacle, the temperature sensor is activated to determine whether the obstacle is human by looking at body temperature. If the obstacle is the human, the sensor will stimulate.
 
 1.3 Glossary
 
 
-
 !http://oi64.tinypic.com/xpttat.jpg(tablo1)!
 	
-
-
-
-
 
 
 1.4 References 
@@ -198,15 +54,15 @@ The purpose of this document is describing the project which is called sensor pr
 
 1.5 Overview of the Document
 
-The second part of the document describes functionalities of the sensor programming with using the Android platform. Informal requirements are described and it is a context for technical requirement specification in the Requirement Specification chapter.
-
+The second part of the document describes functionalities of The Sensor Programming with Using The Android Platform. Informal requirements are described and it is a context for technical requirement specification in the Requirement Specification chapter.
+6
 Requirement Specification chapter is written for software developers and details of the functionality of the application are described in technical terms. 
 
 2.	OVERALL DESCRIPTION
 
 2.1 Product Perspective
 
-	Sensor programming using the Android platform is a system that allows the user to control the robot in real time with the Bluetooth module. Thanks to the exchange of data, the robot informs the user that the obstacle is due to the ultrasonic sensor and the infrared and thermal sensor. At this point, data exchange takes place between the user and the robot.
+Sensor programming using the Android platform is a system that allows the user to control the robot in real time with the Bluetooth module. Thanks to the exchange of data, the robot informs the user that the obstacle is due to the ultrasonic sensor and the infrared and thermal sensor. At this point, data exchange takes place between the user and the robot.
 
 2.1.1. Development Methodology
 
@@ -232,9 +88,10 @@ Members of the software team will give you a brief overview of what tasks you ar
 
 2.2 User Characteristic
 
-2.2.1. Participant
-
-2.2.1.1. Participant must be anyone who can use  Android devices.
+2.2.1. User
+2.2.1.1. The user must be anyone.
+2.2.1.2. The user must have Android device.
+2.2.1.3. The user must activate Bluetooth.
 
 
 3.	REQUIREMENTS SPECIFICATION
@@ -257,26 +114,40 @@ There is only software interface for the Android phone application. In this appl
 	As a communication interface, there is a Bluetooth module that exchanges data between the robot and the Android device. In addition, the obstacle detection sensor and the temperature sensor enable the determination of the obstacles to be encountered. 
 3.2 Functional Requirements
 
-3.2.1.  Menu Use Case for User
+3.2.1.  Profile Management Use Case
 
 Use Case:
-
-Left
-Right
-Go
-Back
-Exit
+• Install Application
+• Activate Bluetooth Connection
+• Start
+• Exit
 
 Diagram:
 !http://oi63.tinypic.com/1581my8.jpg(figure 3)!
 
  
-Figure 3. Menu Use Case for User
+Figure 3. Profile Management Use Case for User
 
 
 
 Brief Description:
-Figure 3  shows menu use case for user diagram. When the user entered the application, the user can display the controls menu then the user can control the robot by using this application. A user can execute functions of move right, move left, go and back.
+Figure 3 shows profile management use case for user diagram. The user must install the application. The user must activate the Bluetooth connection after installing the application. Once the Bluetooth connection is activated, the user can start the application. After the application starts, the user may exit the application depending on the user's request.
+
+
+3.2.2. Menu Use Case for User
+Use Case:
+• Left
+• Right
+• Go
+• Back
+
+Diagram:
+
+//photo diagram
+Figure 4. Menu Use Case for User
+
+Brief Description:
+Figure 4 shows menu use case for user diagram. When the user entered the application, the user can display the controls menu then the user can control the robot by using this application. A user can execute functions of move right, move left, go and back.
 
 Initial Step-By-Step Description:
 
@@ -295,10 +166,12 @@ Initial Step-By-Step Description:
 
 
 3.3 Performance Requirement
+
 Minimum requirements for running application are:
 
-1.	Device: Android Devices
-2.	Operating system: Android (version 3.0 or higher)
+1. Device: Android Devices
+2. Operating system: Android (version 3.0 or higher)
+3. Bluetooth Connection
 
 
 3.4 Software System attributes
@@ -315,15 +188,7 @@ The user should be as close as possible to the device because of Bluetooth is li
 
 3.4.3. Usability
 
-
 When the Bluetooth connection fails, an error message, which explains the reason that why the Bluetooth lose connection should be displayed.
-
-
-
- 
-
-
-
 
 3.4.4. Adaptability
 
@@ -337,7 +202,6 @@ Since only one user uses the system at a time, there is no scalability requireme
 
 Bluetooth requires at most 10 meters square area. There may be an obstacle in the working environment. The robot recognizes these obstacles 10 cm in advance using the sensor. If the robots crash the obstacles, the robot may be damaged.
 As a result of excessive use, the eyes of the user may be deteriorated and the user may be exposed to radiation.
-
 4.	REFERENCES
 
 [1] Ounsrimuang, P. and Nootyaskool, S. (2017). Introducing scrum process optimization. 2017 International Conference on Machine Learning and Cybernetics (ICMLC).
@@ -345,29 +209,3 @@ As a result of excessive use, the eyes of the user may be deteriorated and the u
 [2] Koc, G. and Aydos, M. (2017). Trustworthy scrum: Development of secure software with Scrum. 2017 International Conference on Computer Science and Engineering (UBMK).
 
 
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-***
