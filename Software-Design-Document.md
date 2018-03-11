@@ -29,7 +29,7 @@ List of Figures
 Figure 1. Android layers
 Figure 2. Arduino Uno
 Figure 3. All sprints on the Scrum Board
-Figure 4. Scrum Board with task
+Figure 4. Scrum Board with the task
 Figure 5. Gantt Chart
 Figure 6. Project Plan
 Figure 7. Class Diagram for Sensor Programming
@@ -94,9 +94,9 @@ The Android operating system consists of 4 layers. [1] (figure 1)
 
 	Figure 1. Android Layers
 
-As we can see in Figure 1, the Kernel is the first layer on the Android operating system which
+As we can see in Figure 1, the Kernel is the first layer of the Android operating system which
 is used for memory management, process management, and networking. The second layer is
-Libraries and Runtime which includes all libraries on Android operating system are written in
+Libraries and Runtime which includes all libraries on the Android operating system are written in
 C and C ++. It is invoked via java interface. This layer works with the Dalvik virtual machine.
 This also serves as a kind of translator between the application and the operating system. The
 third layer is application framework which is used to determine the structure of an application
@@ -167,8 +167,8 @@ and the temperature sensor.
 
 The remaining chapters and their contents are listed below.
 Section 2 is the Architectural Design which describes the project development phase.
-Also it contains class diagram of the system and architecture design of the Robot's which
-describes user, pre-conditions and post conditions. Additionally, this section includes activity
+Also, it contains the class diagram of the system and architecture design of the Robot's which
+describes the user, pre-conditions, and post-conditions. Additionally, this section includes activity
 diagram of sensor programming
 Section 3 is Use Case Realization. In this section, a block diagram of the system,
 which is designed according to use cases in SRS document, is displayed and explained and
@@ -187,6 +187,7 @@ While developing the project, we planned to use the Scrum of the Agile software 
 
 
 ![Figure 3. All Sprints on the Scrum Board](https://i.hizliresim.com/QpDygk.png)
+
 Figure 3. All sprints on the Scrum Board
 
 Scrum is a method for experiencing agile software development principles. For this reason, the scrum board consists of six phases. These are such as (figure 4): 
@@ -200,7 +201,8 @@ Members of the software team will give you a brief overview of what tasks you ar
  
 
 ![Figure 4. Scrum With Task](https://i.hizliresim.com/V3oB0P.png)
-Figure 4. Scrum Board with task
+
+Figure 4. Scrum Board with the task
 
 
 
@@ -211,10 +213,12 @@ What works in a project is written once, or sometimes it is kept in mind, and wh
 
 
 ![Figure 5. Gantt Chart](https://i.hizliresim.com/9DMbmO.png)
+
 Figure 5. Gantt Chart 
 
 
-//photo project plan
+![](http://i68.tinypic.com/llev5.png)
+
 Figure 6. Project Plan
 
 ## 2.1.1	Class Diagram
@@ -222,12 +226,13 @@ Figure 6. Project Plan
 
 
 ![Figure 6. Class Diagram for Sensor Programming](https://i.hizliresim.com/MaNRE1.png)
+
 Figure 7. Class Diagram for Sensor Programming
 
 
 Figure 7 displays information about connections between the systems within the project.
 Robot Class is the main system, which contains other systems. It is responsible for connections
-between other systems such as Android Application, Ultrasonic Sensor and Infrared Sensor.
+between other systems such as Android Application, Ultrasonic Sensor, and Infrared Sensor.
 Android Application class represents user control the Robot’s movement methods such as go,
 back, turn left and turn right. Ultrasonic Sensor class is the part where the robot recognizes the
 obstacles. Admin class is for actor which manages the system. Infrared Sensor class detects the
@@ -260,6 +265,7 @@ Post Conditions: Bluetooth must be connected to a device.
 Priority: High
 
 ![Figure 8. Menu Use Case for User](https://i.hizliresim.com/9DMbEZ.png)
+
 Figure 8. Profile Management for User
 
 
@@ -268,14 +274,15 @@ Figure 8. Profile Management for User
 
 
 ![Figure 7.  Activity Diagram](https://i.hizliresim.com/WGBoZm.png)
+
 Figure 9.  Activity Diagram 
 
 Figure 9 shows how the Sensor programming works as an activity diagram. As a first
 step, the user will open the Bluetooth connection on the Android device. The user will launch
 the Android application which is installed. If the Bluetooth connection is not turned on and
 the application is started, the user will exit the application and return to the first stage. If the
-Bluetooth connection is on, the user will start using the movement keys to move the robot. In
-this way the user can control the movement of the robot.
+Bluetooth connection is on, the user will start using the movement,  keys to move the robot. In
+this way, the user can control the movement of the robot.
 
 
 
@@ -295,7 +302,8 @@ Exit
 
 Diagram:
 
- //phpoto menu
+![](http://i63.tinypic.com/ojdsm9.png)
+
 Figure 10. Menu Use Case for User
 
 
