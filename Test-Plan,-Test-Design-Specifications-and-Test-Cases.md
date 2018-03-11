@@ -1,5 +1,5 @@
 
-                                  #   ÇANKAYA UNIVERSITY
+                                  #   CANKAYA UNIVERSITY
                                #    FACULTY OF ENGINEERING
                                # COMPUTER ENGINEERING DEPARTMENT
 
@@ -25,7 +25,7 @@
 # 1.	INTRODUCTION
 1.1 Version Control
 
-//photo
+![](http://i67.tinypic.com/2ev9t7t.png)
 
  ##    1.2 Overview
 The use case of Sensor programming with using Android platform system users namely participant which had been determined in SRS document will be tested.
@@ -35,7 +35,7 @@ This document encapsulates the test plan of the use cases, test design specifica
 
   ##   1.4Terminology
 
-//photo
+![]( http://i63.tinypic.com/szzejb.png)
 
 
 # 2.	FEATURES TO BE TESTED
@@ -61,7 +61,7 @@ Features that will not be tested in this project; the resistance of the device t
 [2] 	Group11_SDD_V2.0, March 13, 2018
 
 
-**# 6.	TEST DESIGN SPECIFICATIONS**
+# 6.	TEST DESIGN SPECIFICATIONS
 ## 6.1  Graphical User Interface (GUI)
 
 ### 6.1.1 Sub features to be tested
@@ -90,9 +90,8 @@ The participant can select a "Bluetooth" button. When the user presses this key,
 ### 6.1.1.8	Exit Button (GUI.EXT_BTN)
 The participant can select an "Exit" button. After pressing this key, the application will be closed.
 
-
-//photo test case
-
+## 6.1.3 Test Cases
+![](http://i67.tinypic.com/14261r4.png)
 
 
 # 6.2  Connectivity(CNC)
@@ -112,7 +111,27 @@ If the connection between the Android device and the robot cannot be established
 
 ### 6.1.4.5	Button Configuration (CNC.CNFGRTN_BTN)
 The participant can select a "Button Configuration" button. When the user presses this button, they can edit the inputs of the button to control the robot movements.
+## 6.1.5 Test Cases
+![](http://i68.tinypic.com/2exmvkl.png)
 
-//photo test case
 # 7.	Detailed Test Cases 
 
+![](http://i66.tinypic.com/mszxph.png)
+
+![](http://i63.tinypic.com/34p1ds8.png)
+
+![](http://i63.tinypic.com/iy1ked.png)
+
+![](http://i68.tinypic.com/2n8x9ah.png)
+
+![](http://i65.tinypic.com/hspdea.png)
+
+![](http://i66.tinypic.com/53mz5x.png)
+
+![](http://i63.tinypic.com/2i724pz.png)
+
+![](http://i63.tinypic.com/2dhi8ug.png)
+
+![](http://i64.tinypic.com/15874uu.png)
+
+![](http://i63.tinypic.com/2ykbcjp.png)
