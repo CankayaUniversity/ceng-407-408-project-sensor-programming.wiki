@@ -1,28 +1,14 @@
 
                                             # **CANKAYA UNIVERSITY **  
-
-
-
                                           ##  **Software Design Document**
-
-
 
 		                  ##  ****SENSOR PROGRAMMING WITH USING ANDROID PLATFORM
 
-
-
-
-
 		                     ###    ESRA YILMAZ -201411070 && AHMET KARA-201611674
 
-
-
-
                                                            25/12/2017
-                                                      -Revision 11.03.2018
+                                                      -Revision 08.05.2018
  
-
-
 
 List of Figures
 
@@ -42,32 +28,15 @@ Figure 10. Menu Use Case for User
 
 ### 1.1 Purpose
 
-The purpose of this Software Design Document (SDD) is to present the details of the project
-entitled "Sensor programming using the Android platform".
-The target group of this project is, someone who has an Android device and knows how to
-use this Android device and who has a Bluetooth connection can take advantage of this
-project. But our primary goal is to identify enemies in the military field. If the project is to be
-successful and military space is to be used, the enemy will be easily detected by the heat
-(infrared) and obstacle detection sensor.
-The purpose of our project is to control the basic movements of the robot using the Android
-application. The user must first install the Android application on the phone before the robot
-and the android device can communicate with each other. After installing the application, it
-can begin to use the application without any system registry. Once the user has entered the
-application, the robot should check to see if it is open. If it is not open, the robot should
-activate the robot with the on / off button. The user should also check that the Bluetooth
-connection is active on the device at the same time. If the robot is open and the user has turned
-on the application, then the interaction between the application and the robot is initiated via
-the Bluetooth connection. In the application, the user can move forward, backward, right, left
-with the help of the robot. The robot will be obstructed in the face of progress. The robot will
-be able to check whether these obstacles are moving objects using the obstacle recognition and
-temperature sensor. The robot will switch on the obstacle recognition sensor in the first place
-to see if there is an obstacle in front of it. If it detects an obstacle in front of you, it will
-activate the heat sensor (infrared sensor) with the body temperature of the living thing in mind.
-If it is the living thing, it will give a strong signal to warn. This is a prototype of a robot that
-can be used to detect a terrorist in the military field. This robot will deliver much better results
-using more robust and sophisticated materials.
-To provide a better understanding, this SDD includes various diagrams such as UML
-diagram, activity diagram.
+The purpose of this Software Design Document (SDD) is to present the details of the project entitled "Sensor programming using the Android platform". 
+The target group of this project is, someone who has an Android device and knows how to use this Android device and who has a Bluetooth connection can take advantage of this project. But our primary goal is to identify enemies in the military field. If the project is to be successful and military space is to be used, the enemy will be easily detected by the heat (infrared) and obstacle detection sensor.
+The goal of our project is to control basic robotics movements using the communication between the Android application and the sensors. In addition, with the robot's automatic mode, the robot controls itself, identifies the obstacles in front, measures the distance between the obstacle and itself, and directs it to the farthest distance. Through this excitement, they will be able to perceive and warn terrorists who have lain in ambush. The loss of life on this count will be the least. In addition, this robot will deliver much more reliable results using robust and sophisticated materials.
+We have two kinds of control mechanisms. The first is that the user can control the robot with the Android device and the second one can control itself with the Auto mode.
+There is only one player in the first mode. The user must first install the Android application on the phone before the robot and the android device can communicate with each other. After installing the application, it can begin to use the application without any system registry. Once the user has entered the application, the robot should check to see if it is open. If it is not open, the robot should activate the robot with the on / off button. The user should also check that the Bluetooth connection is active on the device at the same time. If the robot is open and the user has turned on the application, then the interaction between the application and the robot is initiated via the Bluetooth connection. In the application, the user can move forward, backward, right, left with the help of the robot. 
+
+The second mode, the robot will be obstructed in the face of progress. The robot will be able to check whether these obstacles are moving objects using the obstacle recognition and temperature sensor. The robot will switch on the obstacle recognition sensor in the first place to see if there is an obstacle in front of it. If it detects an obstacle in front of you, it will activate the heat sensor (infrared sensor) with the body temperature of the living thing in mind. If it is the living thing, it will give a strong signal to warn. In briefly, the robot controls itself, identifies the obstacles in front, measures the distance between the obstacle and itself, and directs it to the farthest distance.
+This is a prototype of a robot that can be used to detect a terrorist in the military field. This robot will deliver much better results using more robust and sophisticated materials.
+ To provide a better understanding, this SDD includes various diagrams such as UML diagram, activity diagram.
 
 
 ### 1.2 Scope
@@ -131,31 +100,7 @@ program for Arduino.
 Figure 2. Arduino Uno
 
 
-In our daily lives, sensors used in conjunction with electronic devices play a vital role
-in facilitating life. Today, sensor technology is used in many areas. Examples of areas where
-sensor technology is used include military, airport, factory, shopping mall, and hospitals.
-Today, there are even taps that feel the movement of the hand using the sensor. There are
-many sensor types such as sound, vibration, transport, electric current, magnetic, radio,
-distance, speed, thermal, infrared, temperature. These types of sensors can create a much more
-specific use of the Android platform for users. These areas of use can be particularly suitable
-for people with disabilities, can guide them, and can alert them to obstacles to be met. It can
-be programmed to facilitate everyday life. In addition, the reliability of sensors is increasing
-day by day in terms of security. Sensors capable of detecting explosives or weapons have vital
-preventive measures to detect the location of terrorists, especially in military areas, to take
-countermeasures against possible terrorist attacks by civilian and military personnel. On the
-other hand, the sensor technology is being sold at a reasonable price as its use becomes more
-widespread over the years when it was first produced. This cost is cheap and easily accessible,
-especially in the Chinese market. There is no limit to what needs to be done with using sensor
-technology. These sensors are most commonly used devices, such as Android-based mobile
-phones, tablets, smart clocks. With these devices, we can send data to sensors and easily
-receive data. An example of this is to control a robot with an Android smartphone. With this
-communication between the devices, we can easily implement our needs. We have more than
-one option to communicate between devices. You can use any button on the mobile device, or
-you can say some words (voice commands) to other smart devices, such as a robot, clock, or
-some applications, or alert you to an obstacle when you see an obstacle. The purpose of our
-project is to control the basic movement of the robot using the Android application. The robot
-will be able to check whether there is a moving object using the obstacle recognition sensor
-and the temperature sensor.
+In our daily lives, sensors used in conjunction with electronic devices play a vital role in facilitating life. Today, sensor technology is used in many areas. Examples of areas where sensor technology is used include military area, airports, factories, shopping malls, and hospitals. Today, there are even taps that feel the movement of the hand using the sensor. There are many sensor types such as sound, vibration, transport, electric current, magnetic, radio, distance, speed, thermal, infrared, temperature. These types of sensors can create a much more specific use of the Android platform for users These areas of use can be very useful for people with disabilities, can guide them, and alert them to obstacles to be met. It can be adapted to everyday life. Moreover, the importance of sensors is increasing day by day. Sensors capable of detecting explosives or weapons have vital preventive measures to detect the location of terrorists, especially in military areas, to take countermeasures against possible terrorist attacks by civilian and military personnel. There is no limit to what needs to be done with using sensor technology. The most common areas of use for robotic sensors are different device types like Android-based mobile phone, tablet computer, smart clock. Through these devices, we can send and receive data to the sensors. An example of this is to control a robot with an Android smartphone. Through this communication between the devices, we can easily implement our needs. The user can use any button on mobile devices or say some words to other intelligent devices such as robots, watches, or some applications The goal of our project is to control basic robotics movements using the communication between the Android application and the sensors. In addition, with the robot's automatic mode, the robot controls itself, identifies the obstacles in front, measures the distance between the obstacle and itself, and directs it to the farthest distance.
 
 
 ### 1.3 Glossary
