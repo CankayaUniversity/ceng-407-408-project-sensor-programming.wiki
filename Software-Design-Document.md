@@ -57,11 +57,8 @@ The Android operating system consists of 4 layers. [1] (figure 1)
 4- Applications
 
 
-![Figure 1. Android Layers](https://i.hizliresim.com/zJ8Gb9.png)
 
-
-
-	Figure 1. Android Layers
+[Figure 1. Android Layers](https://i.hizliresim.com/zJ8Gb9.png)
 
 As we can see in Figure 1, the Kernel is the first layer of the Android operating system which
 is used for memory management, process management, and networking. The second layer is
@@ -93,11 +90,8 @@ Raspberry PI and we are at the beginning level, it will be easier for us. We dec
 Arduino UNO with the C language. The program we will code Arduino is a special coding
 program for Arduino.
 
+[Figure 2. Arduino Uno](i.hizliresim.com/bLqvOV.png)
 
-![Figure 2. Arduino Uno](https://i.hizliresim.com/bLqvOV.png)
-
-
-Figure 2. Arduino Uno
 
 
 In our daily lives, sensors used in conjunction with electronic devices play a vital role in facilitating life. Today, sensor technology is used in many areas. Examples of areas where sensor technology is used include military area, airports, factories, shopping malls, and hospitals. Today, there are even taps that feel the movement of the hand using the sensor. There are many sensor types such as sound, vibration, transport, electric current, magnetic, radio, distance, speed, thermal, infrared, temperature. These types of sensors can create a much more specific use of the Android platform for users These areas of use can be very useful for people with disabilities, can guide them, and alert them to obstacles to be met. It can be adapted to everyday life. Moreover, the importance of sensors is increasing day by day. Sensors capable of detecting explosives or weapons have vital preventive measures to detect the location of terrorists, especially in military areas, to take countermeasures against possible terrorist attacks by civilian and military personnel. There is no limit to what needs to be done with using sensor technology. The most common areas of use for robotic sensors are different device types like Android-based mobile phone, tablet computer, smart clock. Through these devices, we can send and receive data to the sensors. An example of this is to control a robot with an Android smartphone. Through this communication between the devices, we can easily implement our needs. The user can use any button on mobile devices or say some words to other intelligent devices such as robots, watches, or some applications The goal of our project is to control basic robotics movements using the communication between the Android application and the sensors. In addition, with the robot's automatic mode, the robot controls itself, identifies the obstacles in front, measures the distance between the obstacle and itself, and directs it to the farthest distance.
@@ -106,7 +100,7 @@ In our daily lives, sensors used in conjunction with electronic devices play a v
 ### 1.3 Glossary
 
 
-![](https://i.hizliresim.com/V3oB5r.png)
+[Glossary](i.hizliresim.com/V3oB5r.png)
 
 ### 1.4 Overview of Document
 
@@ -130,10 +124,8 @@ We are senior students interested in Robotics in Computer Engineering department
 
 While developing the project, we planned to use the Scrum of the Agile software development methodology. A brief description of Scrum is the application development method in software engineering. The basic feature of this development method depends on the observer, the developer, and the repetition. The product owner is the person who gives the products quests, the scrum manager who manages the development team, and a development team is a group of developers working on the program according to the program. The development team has a daily meeting every morning which should be maximum 15 minutes. First, the development and problems of the project are kept on a daily basis and the development of the project is monitored by everyone. At the next stage, product functions are delivered to the customer at regular intervals and evaluated by the customer. And finally, product requirements are not determined at the same time, they are evaluated repeatedly, and adaptations and adjustments are made according to the situation. The aim is to produce the desired product quickly, cheaply and in good quality. Scrum’s period of time which could be 30 days on average. The actions requested by the user are developed and re-glanced over a period of two or four weeks called "Sprint" (figure 3). These sprints are based on the requirements of the user. At the end of each Sprint, the functional part of the software is gone and the customer is available for delivery (presented to the customer for validation). 
 
+[Figure 3. All Sprints On the Scrum Board](https://i.hizliresim.com/QpDygk.png)
 
-![Figure 3. All Sprints on the Scrum Board](https://i.hizliresim.com/QpDygk.png)
-
-Figure 3. All sprints on the Scrum Board
 
 Scrum is a method for experiencing agile software development principles. For this reason, the scrum board consists of six phases. These are such as (figure 4): 
 1) ("Project Needs") are all processes. 
@@ -145,9 +137,8 @@ Scrum is a method for experiencing agile software development principles. For th
 Members of the software team will give you a brief overview of what tasks you are working on in Scrum the day before and what your tasks are about to finish. Tasks that will not finish in a day are marked with a red dot. Thus, the obstacle to be encountered is easily detected and resumed from where it left off. The advantages of Scrum is included working with specialists in with small size group, playing an important role in communication, facilitating information sharing with day-to-day meetings, self-organization, and self-planning [3]. It also focuses on the consistency of stages and the duration of the order with software development process models to improve the intended software product within time and cost estimates [4].
  
 
-![Figure 4. Scrum With Task](https://i.hizliresim.com/V3oB0P.png)
 
-Figure 4. Scrum Board with the task
+[Figure 4. Scrum With Task](https://i.hizliresim.com/V3oB0P.png)
 
 
 
@@ -156,10 +147,8 @@ The project manager uses the Gantt chart to monitor and assess the work of the p
 What works in a project is written once, or sometimes it is kept in mind, and when things start to blend in the project, and when the time is constrained, it may not be clear what time it will work and how long it will work. In summary, with this application, work, personnel and time can be done in the project.
 
 
+[Figure 5. Gantt Chart](https://i.hizliresim.com/9DMbmO.png)
 
-![Figure 5. Gantt Chart](https://i.hizliresim.com/9DMbmO.png)
-
-Figure 5. Gantt Chart 
 
 
 ![](http://i68.tinypic.com/llev5.png)
@@ -169,10 +158,7 @@ Figure 6. Project Plan
 ## 2.1.1	Class Diagram
 
 
-
-![Figure 6. Class Diagram for Sensor Programming](https://i.hizliresim.com/MaNRE1.png)
-
-Figure 7. Class Diagram for Sensor Programming
+[Figure 7. Class Diagram for Sensor Programming](https://i.hizliresim.com/MaNRE1.png)
 
 
 Figure 7 displays information about connections between the systems within the project.
@@ -209,18 +195,11 @@ Post Conditions: Bluetooth must be connected to a device.
 
 Priority: High
 
-![Figure 8. Menu Use Case for User](https://i.hizliresim.com/9DMbEZ.png)
-
-Figure 8. Profile Management for User
-
+[Figure 8. Menu Use Case for User](https://i.hizliresim.com/9DMbEZ.png)
 
 ## 2.3 Activity Diagram
 
-
-
-![Figure 7.  Activity Diagram](https://i.hizliresim.com/WGBoZm.png)
-
-Figure 9.  Activity Diagram 
+[Figure 9. Activity Diagram](https://i.hizliresim.com/WGBoZm.png)
 
 Figure 9 shows how the Sensor programming works as an activity diagram. As a first
 step, the user will open the Bluetooth connection on the Android device. The user will launch
